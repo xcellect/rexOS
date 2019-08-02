@@ -3,7 +3,8 @@
 #include <hardwarecomm/port.h>
 #include <drivers/driver.h>
 #include <common/types.h>
-#include <hardwarecomm/interrupts.h>   
+#include <hardwarecomm/interrupts.h>
+#include <heap.h>
 namespace rexos {
     namespace hardwarecomm {
         // (P.16.) Purpose: Utilizing base address registers at offset 0xE of
